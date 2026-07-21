@@ -1,0 +1,21 @@
+{
+  "name": "01-encrypt-decrypt",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun src/index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/crypto-js": "^4.2.2",
+    "@types/moment": "^2.13.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "crypto-js": "^4.2.0",
+    "moment": "^2.30.1"
+  }
+}
