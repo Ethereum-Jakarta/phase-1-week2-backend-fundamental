@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "ninung",
+    "diseases": [
+      "diare",
+      "demam"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "dudung",
+    "diseases": [
+      "diare"
+    ]
+  }
+]
