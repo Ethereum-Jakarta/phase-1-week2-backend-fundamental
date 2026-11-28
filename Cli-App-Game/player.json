@@ -1,0 +1,30 @@
+[
+  {
+    "username": "TestUser1",
+    "password": "test123",
+    "status": "offline",
+    "lastLogin": "2026-10-25T14:26:00.804Z",
+    "score": 8
+  },
+  {
+    "username": "TestUser2",
+    "password": "test456",
+    "status": "offline",
+    "lastLogin": "2026-10-25T13:53:03.455Z",
+    "score": 9
+  },
+  {
+    "username": "TestUser3",
+    "password": "123456",
+    "status": "offline",
+    "lastLogin": "2026-10-25T14:02:31.934Z",
+    "score": 6
+  },
+  {
+    "username": "TestUser4",
+    "password": "456",
+    "status": "offline",
+    "lastLogin": "2026-10-25T14:18:07.451Z",
+    "score": 11
+  }
+]

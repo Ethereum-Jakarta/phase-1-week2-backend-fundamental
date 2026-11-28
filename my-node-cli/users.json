@@ -1,0 +1,26 @@
+[
+  {
+    "username": "user1",
+    "status": "offline",
+    "lastLogin": "2026-10-24T15:59:53.553Z",
+    "password": "123"
+  },
+  {
+    "username": "user2",
+    "password": "123",
+    "status": "offline",
+    "lastLogin": "2026-04-21T12:26:01.018Z"
+  },
+  {
+    "username": "user3",
+    "password": "123",
+    "status": "offline",
+    "lastLogin": null
+  },
+  {
+    "username": "user4",
+    "userPassword": "123",
+    "status": "offline",
+    "lastLogin": null
+  }
+]

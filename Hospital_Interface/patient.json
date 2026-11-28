@@ -1,0 +1,17 @@
+[
+  {
+    "id": "2602161",
+    "name": "patien1",
+    "diseases": [
+      "flu"
+    ]
+  },
+  {
+    "id": "2602162",
+    "name": "patien2",
+    "diseases": [
+      "cold",
+      "maag"
+    ]
+  }
+]
