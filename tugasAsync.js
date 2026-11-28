@@ -25,14 +25,14 @@ function getUserDataPromise(userId) {
       else{ 
         reject('User not found');
       }
-    });
+    })
 }
 
 // Implementasi Async/Await
 async function getUserDataAsync(userId) {
   //code
   console.log('Please wait, fetching user data using Async/Await...');
-    const user = users.find(user => user.id === userId);
+    const user = await users.find(user => user.id === userId);
     return user;
 }
 
